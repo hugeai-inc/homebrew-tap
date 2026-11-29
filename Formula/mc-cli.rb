@@ -6,31 +6,32 @@
 #
 # The tap repository is hugeai-inc/homebrew-tap (Homebrew's "hugeai-inc/tap").
 # Archives are published on this public repository because hugeai-inc/mission-control is private.
+# Written by the mc-cli release job (hugeai-inc/mission-control, scripts/release-mc-cli.sh tap-formula).
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.5.0"
+  version "0.7.2"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_darwin_arm64.tar.gz"
-      sha256 "152a9303cb232c582a7f0f9487f94ba5eacd44e305303dc72987c35812aa939b"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.2/mc-cli_0.7.2_darwin_arm64.tar.gz"
+      sha256 "189699ada6097d2b2758165c5a177c02242913a826a59b9fe015f3317b8bdf85"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_darwin_amd64.tar.gz"
-      sha256 "59a2d39679ca6960c5a5678afc965a4dc20d7ecd68e346ab9fb2e7c762b6a381"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.2/mc-cli_0.7.2_darwin_amd64.tar.gz"
+      sha256 "1cdf837d4ad4a13bb7f967c03858e48aef98cc4b1311bde3197a75fcc83328b5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_linux_arm64.tar.gz"
-      sha256 "19f6f7ab31495018c64e2cf16b24240142fbde8ea80589a970e5a58b1535ca0d"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.2/mc-cli_0.7.2_linux_arm64.tar.gz"
+      sha256 "a79795bfb3644eea78dd76cabb75b2ea780769c052b0cc0c80146e1a07495f0a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_linux_amd64.tar.gz"
-      sha256 "8f692dceaa0193442fd3aeae89d0e7bb38ccf74d0e2686c0d6cbbb6eef4e3b54"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.2/mc-cli_0.7.2_linux_amd64.tar.gz"
+      sha256 "a8c817cd734677db7c03ecdf2e7ffa9ab154ab296cebebe1024aa4317e71d86a"
     end
   end
 
