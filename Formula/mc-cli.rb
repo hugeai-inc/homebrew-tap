@@ -1,43 +1,29 @@
-# Homebrew formula for mc-cli, the Mission Control command-line (the `mc` command).
-# Prebuilt binaries; not built from source. Install:
+# Homebrew formula for mc-cli, the Go mc client (docs/go-cli/PLAN.md §5, "Brew first"). The package is mc-cli; the
+# command it installs is mc. (Homebrew's `mc` is Midnight Commander, hence the package name and conflicts_with.)
 #
-#   brew tap hugeai-inc/tap
-#   brew install mc-cli
+#   brew tap hugeai-inc/mission-control https://github.com/hugeai-inc/mission-control
+#   brew install --HEAD hugeai-inc/mission-control/mc-cli
 #
-# The tap repository is hugeai-inc/homebrew-tap (Homebrew's "hugeai-inc/tap").
-# Archives are published on this public repository because hugeai-inc/mission-control is private.
+# It builds from source with Go, and Homebrew fetches the source with git, so your own GitHub sign-in is enough
+# while this repository is private. Prebuilt bottles from the public hugeai-inc/homebrew-tap come later (PLAN §5.1).
+# CI installs this formula on every change to it or to mc-go/ (.github/workflows/mc-go.yml).
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.5.0"
   license :cannot_represent
+  url "https://github.com/hugeai-inc/mission-control.git", tag: "mc-cli/v0.7.1", revision: "335479a606f7354990e1d17500954984e7bdd53a"
+  version "0.7.1"
+  head "https://github.com/hugeai-inc/mission-control.git", branch: "main"
 
-  on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_darwin_arm64.tar.gz"
-      sha256 "152a9303cb232c582a7f0f9487f94ba5eacd44e305303dc72987c35812aa939b"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_darwin_amd64.tar.gz"
-      sha256 "59a2d39679ca6960c5a5678afc965a4dc20d7ecd68e346ab9fb2e7c762b6a381"
-    end
-  end
-
-  on_linux do
-    if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_linux_arm64.tar.gz"
-      sha256 "19f6f7ab31495018c64e2cf16b24240142fbde8ea80589a970e5a58b1535ca0d"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.5.0/mc-cli_0.5.0_linux_amd64.tar.gz"
-      sha256 "8f692dceaa0193442fd3aeae89d0e7bb38ccf74d0e2686c0d6cbbb6eef4e3b54"
-    end
-  end
+  depends_on "go" => :build
 
   conflicts_with "midnight-commander", because: "both install an `mc` binary"
 
   def install
-    bin.install "mc"
+    cd "mc-go" do
+      ldflags = "-s -w -X github.com/hugeai-inc/mission-control/mc-go/internal/buildinfo.Version=#{version}"
+      system "go", "build", "-buildvcs=false", *std_go_args(output: bin/"mc", ldflags:), "./cmd/mc"
+    end
     generate_completions_from_executable(bin/"mc", shell_parameter_format: :cobra)
   end
 
