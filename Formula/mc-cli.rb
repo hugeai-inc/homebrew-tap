@@ -10,28 +10,28 @@
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.7.3"
+  version "0.7.4"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.3/mc-cli_0.7.3_darwin_arm64.tar.gz"
-      sha256 "dc7c62c209db52650902ff5292c6605afd656dd4f89fcfdbd5d74764b5fba7b2"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.4/mc-cli_0.7.4_darwin_arm64.tar.gz"
+      sha256 "4d206a636f0f22414baf6370292588ba6f2c999406c98e5c170fc0ac18fd0fd7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.3/mc-cli_0.7.3_darwin_amd64.tar.gz"
-      sha256 "5c637ce93b6ad25acba76aaad39327015df758cca4de767152031f451cb9543e"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.4/mc-cli_0.7.4_darwin_amd64.tar.gz"
+      sha256 "0a22fdbd3d9958bd0b631638290338259bd4597e7300a84cfd07cc217ebda8bc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.3/mc-cli_0.7.3_linux_arm64.tar.gz"
-      sha256 "bbb57959b8cd28a586d5c7fdcadd15520a71aec276ba33f03f60430b1ab43e61"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.4/mc-cli_0.7.4_linux_arm64.tar.gz"
+      sha256 "6a2b06ddc854bea5566f838c611b0c132cde5a402bbef6a6950d04b5dbd7a3b8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.3/mc-cli_0.7.3_linux_amd64.tar.gz"
-      sha256 "ee22d12a60e0a167f48c55eb39b4007f756a33254bf32dade363c3ee02451289"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.7.4/mc-cli_0.7.4_linux_amd64.tar.gz"
+      sha256 "afbe21f70011dc7f25169d7162344b660f47a4c801c701294b7e3f89e30b467e"
     end
   end
 
