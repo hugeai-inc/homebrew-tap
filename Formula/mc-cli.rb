@@ -10,28 +10,28 @@
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.9.0"
+  version "0.10.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.9.0/mc-cli_0.9.0_darwin_arm64.tar.gz"
-      sha256 "84f87c300b67509d2356208278289ae1d9a2c46b4ff776a584149de8dcc7163c"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.10.0/mc-cli_0.10.0_darwin_arm64.tar.gz"
+      sha256 "12ecc66408a590b4b22ba47619dded2adf1bc522ba6057991b86be8fde0b2dc9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.9.0/mc-cli_0.9.0_darwin_amd64.tar.gz"
-      sha256 "b1ff6034280aef25e87850344712fe6dea8d883e5786ac2e0ad8561c19053ef7"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.10.0/mc-cli_0.10.0_darwin_amd64.tar.gz"
+      sha256 "36b6bc8e027935105843d3b110ad72152d1cb14becfcfc4ad0ae416b4f0c5de8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.9.0/mc-cli_0.9.0_linux_arm64.tar.gz"
-      sha256 "031e549e5eff35cb7a205b631245499e6c6c0618cbe79e1d2fe02bf995567e8d"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.10.0/mc-cli_0.10.0_linux_arm64.tar.gz"
+      sha256 "87e700a5b5db5abc030fa5630e3031e3beb0be3c1ea2b82d02c4a4dc6e6aa6ee"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.9.0/mc-cli_0.9.0_linux_amd64.tar.gz"
-      sha256 "b50486ebb30ad24fa442db2bf384d74b24962992d022771a7eb8ae58ed8a997d"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.10.0/mc-cli_0.10.0_linux_amd64.tar.gz"
+      sha256 "56035d33e874941e8b6373ee51446cb5b86afcec7d3acbccfdd90d63306d1768"
     end
   end
 
