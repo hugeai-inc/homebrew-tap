@@ -10,28 +10,28 @@
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.17.0"
+  version "0.18.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.17.0/mc-cli_0.17.0_darwin_arm64.tar.gz"
-      sha256 "9c35d1e5c1f05f9565840f7ec014b83c728e06bc01d67faeea38d8b4d7a8636e"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.18.0/mc-cli_0.18.0_darwin_arm64.tar.gz"
+      sha256 "43b08fe585a4a7010a3f1494b3f09de0f5337950746bb640fd3d4bef919c0306"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.17.0/mc-cli_0.17.0_darwin_amd64.tar.gz"
-      sha256 "99f6bd2a9c134c1a328eb85239be784298b878ae5ae38317e387acbef0bece0a"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.18.0/mc-cli_0.18.0_darwin_amd64.tar.gz"
+      sha256 "1980532aeca4c7e36322a88ff206bbf64161df54ee044992349aec24fe1d5041"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.17.0/mc-cli_0.17.0_linux_arm64.tar.gz"
-      sha256 "b78e613074cb014f1fc0bb02f61a2fb654130cf7ac7a3c9ab320afd9f65330ab"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.18.0/mc-cli_0.18.0_linux_arm64.tar.gz"
+      sha256 "e55b64b82e5a72a5046f346f64e20b2ae6bce82dac25defc8b0c4b8c43224c4c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.17.0/mc-cli_0.17.0_linux_amd64.tar.gz"
-      sha256 "2633280211d48791a0c93d17fe41a6fe20832aa934e76a699e823483d61cd32c"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.18.0/mc-cli_0.18.0_linux_amd64.tar.gz"
+      sha256 "7d1f2ce5460944df842f63569ffb2efc286fd2ea6c1ea36c6d26dede8423c8a1"
     end
   end
 
