@@ -10,28 +10,28 @@
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.14.1"
+  version "0.15.0"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_darwin_arm64.tar.gz"
-      sha256 "0a0c4b384c0dc9383481e3bd7e237bab6f73f1a3000149b6af8320f1d301a4de"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.15.0/mc-cli_0.15.0_darwin_arm64.tar.gz"
+      sha256 "3c11d5b8c58f3b5533687b5b5f0c3d2b0b49411aa851ebd6bd0993c91b66a122"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_darwin_amd64.tar.gz"
-      sha256 "7b00247a415d3488a784c060da55dfe760a172f3238d580ecdd3b58156d12f1b"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.15.0/mc-cli_0.15.0_darwin_amd64.tar.gz"
+      sha256 "bc8662857aeca42458d5837f88457920232755f129061e941b6aa750db277a54"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_linux_arm64.tar.gz"
-      sha256 "43d9d5147fdaac011b92aa1131bb4b21bae91c0d9a337e1539ebf38742b11643"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.15.0/mc-cli_0.15.0_linux_arm64.tar.gz"
+      sha256 "108f020a77e80b72866e713fcf3532c26f20a2788a667cc847df1838107d2d52"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_linux_amd64.tar.gz"
-      sha256 "3478c849aac274936645da36c67663647a077502419da747d6d84d76b2502374"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.15.0/mc-cli_0.15.0_linux_amd64.tar.gz"
+      sha256 "e4bcef4efed9ca695bd49fc21f2ef64d88aa891c0195330b30c4e4ed0b882019"
     end
   end
 
