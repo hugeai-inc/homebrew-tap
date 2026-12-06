@@ -10,28 +10,28 @@
 class McCli < Formula
   desc "Run a hundred agents like you run one: the Mission Control command-line"
   homepage "https://github.com/hugeai-inc/mission-control"
-  version "0.14.0"
+  version "0.14.1"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.0/mc-cli_0.14.0_darwin_arm64.tar.gz"
-      sha256 "3c3e47bde7d0a9315b64c8037710c70df89f0360f01e641330aa98927eda8a04"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_darwin_arm64.tar.gz"
+      sha256 "0a0c4b384c0dc9383481e3bd7e237bab6f73f1a3000149b6af8320f1d301a4de"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.0/mc-cli_0.14.0_darwin_amd64.tar.gz"
-      sha256 "5f65319f7dd9572dcf01558db4f580947ced17c4e629241ae8dd711a36548078"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_darwin_amd64.tar.gz"
+      sha256 "7b00247a415d3488a784c060da55dfe760a172f3238d580ecdd3b58156d12f1b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.0/mc-cli_0.14.0_linux_arm64.tar.gz"
-      sha256 "9f2eb130e28d1cf386b3f9dc8df7733ee607da0d4b83fc557e61f85c549af613"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_linux_arm64.tar.gz"
+      sha256 "43d9d5147fdaac011b92aa1131bb4b21bae91c0d9a337e1539ebf38742b11643"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.0/mc-cli_0.14.0_linux_amd64.tar.gz"
-      sha256 "8fa5ae0991f963c25b6c19dabe73c70eb9e3a72c4804a06776cd2fdc94170097"
+      url "https://github.com/hugeai-inc/homebrew-tap/releases/download/mc-cli%2Fv0.14.1/mc-cli_0.14.1_linux_amd64.tar.gz"
+      sha256 "3478c849aac274936645da36c67663647a077502419da747d6d84d76b2502374"
     end
   end
 
